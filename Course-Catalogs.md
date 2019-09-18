@@ -17,7 +17,7 @@ import uwtools.course_catalogs
 Arg | Type | Default | Description
 --- | --- | --- | ---
 `campuses` | `list` or `dict` | `['Seattle', 'Bothell', 'Tacoma']` | The Campuses to get the course catalogs from. Can either be a `list` of campuses, or a `dict` where the keys are the campuses and values are a list of departments to parse from that campus. The dictionary parameter would resemble this: `{'Seattle': ['EE', 'MSE', 'POLS'], 'Bothell': ['BBUS']}`. You can select which campuses and departments you want to parse.
-`struct` | `str` | `df` | Short for *Data Structure* and determines the return type for the course catalog.  \n  `df` -> *Pandas DataFrame*.  \n  `dict` -> *Python Dictionary*
+`struct` | `str` | `'df'` | Short for *Data Structure* and determines the return type for the course catalog.  \n`df` -> *Pandas DataFrame*.  \n`dict` -> *Python Dictionary*
 `show_progress` | `bool` | `False` | Displays a progress meter in the console if `True`, otherwise does not. 
 
 ### Returns
@@ -28,7 +28,7 @@ A *Pandas DataFrame* or *Python Dictionary* (depending on the `struct` parameter
 
 Since every time this method is called, the [UW Course Catalog](http://www.washington.edu/students/crscat/) is parsed, it is recommended that you store the data in a file for later use, to prevent parsing the catalog more than necessary.
 
-If you use the default `struct=df`, you can store the information as a csv file using the following:
+If you use the default `struct='df'`, you can store the information as a csv file using the following:
 
 ```python
 
@@ -56,7 +56,7 @@ course_catalog.fillna('', inplace=True)
 
 ***
 
-If you're not familiar with the *Pandas* library, you can choose `struct=dict`, and create a `.json` file with the Dictionary as follows:
+If you're not familiar with the *Pandas* library, you can choose `struct='dict'`, and create a `.json` file with the Dictionary as follows:
 
 ```python
 
