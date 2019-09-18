@@ -16,7 +16,7 @@ import uwtools.get_quarter_ranges
 
 Arg | Type | Default | Description
 --- | --- | --- | ---
-`year` | `str` | `None` | The academic year to get quarter date ranges from.<br/>Example: 2019-2020 -> `'1920'`.<br/>Academic years starting from 2014-2015 (`'1415'`) are supported.
+`year` | `str` | `None` | The academic year to get quarter date ranges from.<br/>Example: 2019-2020 -> `'1920'`.<br/>Academic years starting from 2014-2015 (`'1415'`) are supported. If `year=None`, then the quarter ranges from the current academic year will be returned. 
 
 ### Returns
 
