@@ -1,6 +1,6 @@
 # Departments
 
-The `departments` returns information about all departments at each Campus at UW. 
+The `departments` method returns information about all departments at each Campus at UW. 
 
 ### Import
 
