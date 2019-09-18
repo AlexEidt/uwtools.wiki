@@ -16,8 +16,8 @@ import uwtools.departments
 
 Arg | Type | Default | Description
 --- | --- | --- | ---
-`campuses` | `list` | `['Seattle', 'Bothell', 'Tacoma']` | The Campuses to get the course catalogs from.
-`struct` | `str` | `'df'` | Short for *Data Structure* and determines the return type for the course catalog.<br/>`'df'` -> *Pandas DataFrame*<br/>`'dict'` -> *Python Dictionary*<br/>`'list'` -> *List*
+`campuses` | `list` | `['Seattle', 'Bothell', 'Tacoma']` | The Campuses to get the departments from.
+`struct` | `str` | `'df'` | Short for *Data Structure* and determines the return type for the departments.<br/>`'df'` -> *Pandas DataFrame*<br/>`'dict'` -> *Python Dictionary*<br/>`'list'` -> *List*
 `flatten` | `str` | `'default'` | If `struct='dict'`<br/>`'default'`: {Campus -> {College -> {Department Name: Department Full Name}}}<br/>`'college'`: {College -> {{Department Name: Department Full Name}}}<br/>`'department'`: {Department Name: Department Full Name}<br/>`'campus'`: {Campus -> {Department Name: Department Full Name}}<br/>`'campege'`: {Campus -> \[College\]}<br/><br/>If `struct='list'`<br/>`'college'`: List of all colleges across all campuses in `campuses`<br/>`'dep-abbrev'`: Short for Department Abbreviation. List of all department abbreviated names across all campuses in `campuses`<br/>`'dep-full'`: Short for Full Department Names. List of all department abbreviated names across all campuses in `campuses`
 
 ### Returns
