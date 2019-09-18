@@ -17,7 +17,7 @@ import uwtools.course_catalogs
 Arg | Type | Default | Description
 --- | --- | --- | ---
 `campuses` | `list` or `dict` | `['Seattle', 'Bothell', 'Tacoma']` | The Campuses to get the course catalogs from. Can either be a `list` of campuses, or a `dict` where the keys are the campuses and values are a list of departments to parse from that campus. The dictionary parameter would resemble this: `{'Seattle': ['EE', 'MSE', 'POLS'], 'Bothell': ['BBUS']}`. You can select which campuses and departments you want to parse.
-`struct` | `str` | `df` | Short for *Data Structure* and determines the return type for the course catalog.\n`df` -> *Pandas DataFrame*.\n`dict` -> *Python Dictionary*
+`struct` | `str` | `df` | Short for *Data Structure* and determines the return type for the course catalog.  \n`df` -> *Pandas DataFrame*.  \n`dict` -> *Python Dictionary*
 `show_progress` | `bool` | `False` | Displays a progress meter in the console if `True`, otherwise does not. 
 
 ### Returns
@@ -103,7 +103,7 @@ Columns used in the DataFrame are (in this order):
 ['Campus', 'Department Name', 'College', 'Course Number', 'Course Name', 'Credits', 'Areas of Knowledge', 'Quarters Offered', 'Offered with', 'Prerequisites', 'Co-Requisites', 'Description']
 ```
 
-Column Descriptions are listed <a href="#coldesc">below</a>.
+**Column Descriptions are listed at the bottom of the page.**
 
 The call to the `course_catalogs` function with the following parameters will yield the DataFrame below.
 
