@@ -25,6 +25,9 @@ A *Python Dictionary* with Quarter Abbreviation keys mapping to list of `datetim
 Example for the `1920` Academic Year at UW:
 
 ```python
+
+get_quarter_ranges(year='1920')
+
 {'AUT': [
     datetime.date(2019, 9, 25), 
     datetime.date(2019, 12, 6)
