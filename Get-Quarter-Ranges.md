@@ -20,7 +20,7 @@ Arg | Type | Default | Description
 
 ### Returns
 
-A *Python Dictionary* with Quarter Abbreviation keys mapping to list of datetime objects representing the range of dates for that quarter.
+A *Python Dictionary* with Quarter Abbreviation keys mapping to list of `datetime` objects representing the range of dates for that quarter.
 
 Example for the `1920` Academic Year at UW:
 
