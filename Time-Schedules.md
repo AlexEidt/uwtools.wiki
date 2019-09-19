@@ -1,6 +1,15 @@
 # Time Schedules
 
 The `time_schedules` method parses the [UW Time Schedules](https://www.washington.edu/students/timeschd/) and returns this information in a *Pandas DataFrame* or a *Python Dictionary*. Parsing is fast, ranging from 10 to 45 seconds to parse the Time Schedules for **every** UW Campus. If a course has meeting times *to be arranged* or if any information is not given, this information is set to `None`.
+<br/>
+<br/>
+For UW Seattle and Tacoma, Time Schedules are available beginning Winter (WIN) Quarter 2003. Autumn (AUT) Quarter 2002 is not available.
+<br/>
+UW Bothell's Time Schedule archive begins Autumn (AUT) 2012.
+
+Check out the Time Schedule Archive for [Seattle](https://www.washington.edu/students/timeschd/archive/), [Tacoma](https://www.washington.edu/students/timeschd/T/archive.html) and [Bothell](https://www.uwb.edu/registration/time).
+<br/>
+You'll notice that for the Tacoma and Bothell archives, the links on the pages do not go back to AUT2002 and AUT2012 (for each campus). These time schedules, however, are still available.
 
 ### Import
 
