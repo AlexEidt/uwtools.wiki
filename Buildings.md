@@ -6,10 +6,6 @@ The `buildings` method returns information about all buildings at each Campus at
 
 ```python
 from uwtools import buildings
-
-or
-
-import uwtools.buildings
 ```
 
 ### Args
