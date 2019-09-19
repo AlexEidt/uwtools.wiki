@@ -20,8 +20,8 @@ Arg | Type | Default | Description
 `quarter` | `str` | | The quarter to get Time Schedules from.<br/>**Required**
 `campuses` | `list` | `['Seattle', 'Bothell', 'Tacoma']` | The Campuses to get the Time Schedules from.
 `struct` | `str` | `'df'` | Short for *Data Structure* and determines the return type for the Time Schedules.<br/>`'df'` -> *Pandas DataFrame*<br/>`'dict'` -> *Python Dictionary*
-`include_datetime` | `bool` | `False` | Adds two columns to the DataFrame/Dict, ['Start', 'End'] which are datetime objects representing the start and ending times for the course. This is useful when checking if courses overlap or other analysis relating to duration of courses, etc...<br/>**WARNING**: Including the datetime may result in slower performance. ~10-15 seconds.
-`json_ready` | `bool` | `False` | If `struct='dict'`, and you would like to store the dict in a `.json` file, if `json_ready` is `True`, removes all the datetime objects to prevent `TypeErrors` when converting to JSON. 
+`include_datetime` | `bool` | `False` | Adds two columns to the DataFrame/Dict, ['Start', 'End'] which are `datetime` objects representing the start and ending times for the course. This is useful when checking if courses overlap or other analysis relating to duration of courses, etc...<br/>**WARNING**: Including the `datetime` may result in slower performance. ~10-15 seconds.
+`json_ready` | `bool` | `False` | If `struct='dict'`, and you would like to store the dict in a `.json` file, if `json_ready` is `True`, removes all the `datetime` objects to prevent `TypeErrors` when converting to JSON. 
 
 ### Returns
 
@@ -178,8 +178,8 @@ Column Name | Description
 **Section** | The Section Name of the course section. Lectures usually have a single capital letter, while Quiz, Lab and Studio sections have same the captial letter as their lecture, followed by another capital letter or number to identify them.
 **Type** | LECT -> Lecture<br/>QZ -> Quiz Section<br/>LB -> Lab Section<br/>ST -> Studio Section
 **Time** | The time as a string given with the course in the Time Schedule. Example: 920-1120. A **P** at the end of the **Time** string indicates PM. Example: 630-920P.
-**Start** | The starting time of the course specified in **Time** as a datetime object.
-**End** | The ending time of the course specified in **Time** as a datetime object.
+**Start** | The starting time of the course specified in **Time** as a `datetime` object.
+**End** | The ending time of the course specified in **Time** as a `datetime` object.
 **Building** | The building the course section is in.
 **Room Number** | The room number of the room the course section is in.
 **Campus** | The campus the course section is offered at.
