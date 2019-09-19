@@ -1,6 +1,6 @@
 # Time Schedules
 
-The `time_schedules` method parses the [UW Time Schedules](https://www.washington.edu/students/timeschd/) and returns this information in a *Pandas DataFrame* or a *Python Dictionary*. Parsing is fast, ranging from 10 to 45 seconds to parse the Time Schedules for **every** UW Campus.
+The `time_schedules` method parses the [UW Time Schedules](https://www.washington.edu/students/timeschd/) and returns this information in a *Pandas DataFrame* or a *Python Dictionary*. Parsing is fast, ranging from 10 to 45 seconds to parse the Time Schedules for **every** UW Campus. If a course has meeting times *to be arranged* or if any information is not given, this information is set to `None`.
 
 ### Import
 
@@ -16,8 +16,8 @@ import uwtools.time_schedules
 
 Arg | Type | Default | Description
 --- | --- | --- | ---
-`year` | `int` | | The year to get Time Schedules from. **Required**
-`quarter` | `str` | | The quarter to get Time Schedules from. **Required**
+`year` | `int` | | The year to get Time Schedules from.<br/>**Required**
+`quarter` | `str` | | The quarter to get Time Schedules from.<br/>**Required**
 `campuses` | `list` | `['Seattle', 'Bothell', 'Tacoma']` | The Campuses to get the Time Schedules from.
 `struct` | `str` | `'df'` | Short for *Data Structure* and determines the return type for the Time Schedules.<br/>`'df'` -> *Pandas DataFrame*<br/>`'dict'` -> *Python Dictionary*
 `include_datetime` | `bool` | `False` | Adds two columns to the DataFrame/Dict, ['Start', 'End'] which are datetime objects representing the start and ending times for the course. This is useful when checking if courses overlap or other analysis relating to duration of courses, etc...<br/>**WARNING**: Including the datetime may result in slower performance. ~10-15 seconds.
@@ -25,7 +25,7 @@ Arg | Type | Default | Description
 
 ### Returns
 
-A *Pandas DataFrame* or *Python Dictionary* (depending on the `struct` parameter) representing the Time Schedules for all UW Campuses in the 'campuses' list. 
+A *Pandas DataFrame* or *Python Dictionary* (depending on the `struct` parameter) representing the Time Schedules for all UW Campuses in the `campuses` list. 
 
 ### Storing Information in Files
 
@@ -37,7 +37,7 @@ If you use the default `struct='df'`, you can store the information as a csv fil
 
 import uwtools
 
-# Get the departments from the uwtools library as a
+# Get the time schedules from the uwtools library as a
 # pandas DataFrame
 time_schedule = uwtools.time_schedules(struct='df', include_datetime=True)
 
