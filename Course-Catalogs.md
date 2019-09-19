@@ -6,10 +6,6 @@ The `course_catalogs` method allows you to quickly parse the UW Course Catalog f
 
 ```python
 from uwtools import course_catalogs
-
-or
-
-import uwtools.course_catalogs
 ```
 
 ### Args
