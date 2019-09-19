@@ -6,10 +6,6 @@ The `departments` method returns information about all departments at each Campu
 
 ```python
 from uwtools import departments
-
-or
-
-import uwtools.departments
 ```
 
 ### Args
