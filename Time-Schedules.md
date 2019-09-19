@@ -13,10 +13,6 @@ You'll notice that for the Tacoma and Bothell archives, the links on the pages d
 
 ```python
 from uwtools import time_schedules
-
-or
-
-import uwtools.time_schedules
 ```
 
 ### Args
