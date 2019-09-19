@@ -96,6 +96,14 @@ with open('FILE_LOCATION', mode='r') as f:
 
 ### Examples
 
+#### Progress Bar
+
+Progress bar will show you how many iterations have passed, as well as iterations per second (it/s) and the elapsed time.
+
+```python
+578it [00:23, 17.15it/s]
+```
+
 #### DataFrame `[struct='df']`
 
 Columns used in the DataFrame (with `datetime=True`) are (in this order):
