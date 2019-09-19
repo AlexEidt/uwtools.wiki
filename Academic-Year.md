@@ -1,7 +1,5 @@
 # Academic Year
 
-# Get Quarter 
-
 The `academic_year` method returns the academic year based on the `year` parameter.
 
 ### Import
