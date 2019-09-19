@@ -21,7 +21,7 @@ Arg | Type | Default | Description
 
 ### Returns
 
-A *Python Dictionary* representing the buildings for all UW Campuses in the `campuses` list. BUildings are not separated by campus. To get all buildings from a certain campus, pass that campus into the `campuses` parameters.
+A *Python Dictionary* representing the buildings for all UW Campuses in the `campuses` list. Buildings are not separated by campus. To get all buildings from a certain campus, pass that campus into the `campuses` parameters.
 
 ### Storing Information in Files
 
