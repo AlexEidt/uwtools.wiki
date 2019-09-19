@@ -6,10 +6,6 @@ The `academic_year` method returns the academic year based on the `year` paramet
 
 ```python
 from uwtools import academic_year
-
-or
-
-import uwtools.academic_year
 ```
 
 ### Args
