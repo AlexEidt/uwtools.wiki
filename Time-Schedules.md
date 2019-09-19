@@ -21,6 +21,7 @@ Arg | Type | Default | Description
 `campuses` | `list` | `['Seattle', 'Bothell', 'Tacoma']` | The Campuses to get the Time Schedules from.
 `struct` | `str` | `'df'` | Short for *Data Structure* and determines the return type for the Time Schedules.<br/>`'df'` -> *Pandas DataFrame*<br/>`'dict'` -> *Python Dictionary*
 `include_datetime` | `bool` | `False` | Adds two columns to the DataFrame/Dict, ['Start', 'End'] which are `datetime` objects representing the start and ending times for the course. This is useful when checking if courses overlap or other analysis relating to duration of courses, etc...<br/>**WARNING**: Including the `datetime` may result in slower performance. ~10-15 seconds.
+`show_progress` | `bool` | `False` | Displays a progress meter in the console if `True`, otherwise does not. 
 `json_ready` | `bool` | `False` | If `struct='dict'`, and you would like to store the dict in a `.json` file, if `json_ready` is `True`, removes all the `datetime` objects to prevent `TypeErrors` when converting to JSON. 
 
 ### Returns
