@@ -26,7 +26,7 @@ A *Python Dictionary* representing the buildings for all UW Campuses in the `cam
 import json
 import uwtools
 
-# Get the departments from the uwtools library as a
+# Get the buildings from the uwtools library as a
 # python Dictionary
 buildings = uwtools.buildings(struct='dict')
 
