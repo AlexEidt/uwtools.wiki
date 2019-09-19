@@ -58,8 +58,8 @@ import pandas as pd
 time_schedule = pd.read_csv('FILE_LOCATION', index_col=0)
 # If you had include_datetime=True, this next part is necessary to
 # read in the 'Start' and 'End' columns are datetimes
-time_schedule['Start'] = pd.to_datetime(time_schedule['Start'])
-time_schedule['End'] = pd.to_datetime(time_schedule['End'])
+time_schedule['Start'] = pd.to_datetime(time_schedule['Start']).dt.time
+time_schedule['End'] = pd.to_datetime(time_schedule['End']).dt.time
 
 ```
 
