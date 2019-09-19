@@ -29,7 +29,7 @@ A *Python Dictionary* representing the building coordinates for all UW Campuses 
 import json
 import uwtools
 
-# Get the departments from the uwtools library as a
+# Get the coordinates from the uwtools library as a
 # python Dictionary
 buildings = uwtools.geocode(struct='dict')
 
