@@ -6,10 +6,6 @@ The `get_quarter` method returns the current quarter(s) at UW based on the curre
 
 ```python
 from uwtools import get_quarter
-
-or
-
-import uwtools.get_quarter
 ```
 
 ### Args
