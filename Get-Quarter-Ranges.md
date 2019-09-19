@@ -6,10 +6,6 @@ The `get_quarter_ranges` method returns information about the date ranges of qua
 
 ```python
 from uwtools import get_quarter_ranges
-
-or
-
-import uwtools.get_quarter_ranges
 ```
 
 ### Args
