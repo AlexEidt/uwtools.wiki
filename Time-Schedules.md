@@ -143,7 +143,7 @@ time_schedules(campuses=['Seattle', 'Bothell', 'Tacoma'], struct='df', include_d
 
 #### Dictionary `[struct='dict']`
 
-The call to the `departments` function with the following parameters will yield the Dictionary below. The Dictionary is essentially a list of dictionaries, with each item in the list being the data for one course section as UW.
+The call to the `departments` function with the following parameters will yield the Dictionary below. The Dictionary is essentially a list of dictionaries, with each item in the list being the data for one course section at UW.
 
 ```python
 departments(campuses=['Seattle', 'Bothell', 'Tacoma'], struct='dict', json_ready=True)
