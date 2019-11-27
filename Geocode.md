@@ -31,7 +31,7 @@ import uwtools
 
 # Get the coordinates from the uwtools library as a
 # python Dictionary
-buildings = uwtools.geocode(struct='dict')
+buildings = uwtools.geocode()
 
 with open('FILE_LOCATION', mode='w') as f:
     # Indent and sort_keys are optional parameters, but help when looking 
